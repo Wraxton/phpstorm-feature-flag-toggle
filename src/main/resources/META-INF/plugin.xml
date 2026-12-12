@@ -1,0 +1,21 @@
+<idea-plugin url="https://github.com/Wraxton/phpstorm-feature-flag-toggle">
+    <id>com.wraxton.featureflagtoggle</id>
+    <name>Feature Flag Toggle</name>
+    <vendor email="scott@wraxton.com">Scott Wraxton</vendor>
+    <description><![CDATA[
+    Click the flag icon beside a PHP feature flag to cycle it through <code>true</code>, <code>false</code> and its condition.
+    <p>Set your flag files under Settings | Tools | Feature Flag Toggle (default <code>config/features.php</code>).</p>
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+    <depends>com.jetbrains.php</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <codeInsight.lineMarkerProvider language="PHP"
+                                        implementationClass="com.wraxton.featureflagtoggle.FlagLineMarkerProvider"/>
+        <projectConfigurable parentId="tools"
+                             instance="com.wraxton.featureflagtoggle.FlagConfigurable"
+                             id="com.wraxton.featureflagtoggle"
+                             displayName="Feature Flag Toggle"/>
+    </extensions>
+</idea-plugin>
