@@ -2,6 +2,8 @@
 
 PhpStorm plugin. Click the flag beside a PHP feature flag to cycle it `true` → `false` → condition → `true`.
 
+![Clicking the gutter flags cycles each feature flag between true, false and its condition](docs/demo.gif)
+
 ## Use
 
 - Green flag is `true`, red is `false`, amber is a condition. Hover the flag to see what a click will set.
